@@ -1,0 +1,9 @@
+# SSL Monitor — domains to check
+# One domain per line. Lines starting with # are ignored.
+# No need to include https:// — just the domain name.
+
+google.com
+github.com
+python.org
+cloudflare.com
+example.com
